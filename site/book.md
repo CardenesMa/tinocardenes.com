@@ -112,20 +112,21 @@ Free music instruction in Pittsburgh's Shadyside neighborhood for students who o
 
 SonicScore is the official editor for creating and customizing sound bath notation. Create, share, and print fully customizable SonicScore projects with ease, and upgrade your sound bath courses with the only notation software designed specifically for sound practitioners.
 
-Enjoy complete control over colors, fonts, styles, and symbols while adjusting text, spacing, and layouts to fit your needs. Use the provided symbols or design your own. Your work stays secure with encrypted files for privacy and protection.
+Enjoy complete control over colors, fonts, styles, and symbols while adjusting text, spacing, and layouts to fit your needs. Use the provided symbols or design your own. 
 
+I also created the SonicScore website! If you're a sound practitioner, enjoy sound baths, or just want to see something new, check it out!
 :::links
-- [Download for Mac](https://github.com/CardenesMa/SonicScore/archive/refs/heads/main.zip)
-- [Source on GitHub](https://github.com/CardenesMa/SonicScore)
+- [Official Site](https://sonicscore.tinocardenes.com)
 :::
 
-::plate{src=/images/sonicscore.png kind=figure fill alt="SonicScore logo" caption="SonicScore"}
-
+::pagebreak 
+::plate{src=/images/sonicscore.png  fill kind=figure alt="SonicScore logo"}
 
 # CAMLab Immersive Room {subtitle="For Harvard's CAMLab Summer Studio 2026"}
 
 ::youtube{id=eqMwIz2O2rU}
-**This video is best watched on the YouTube website.** VR equipment makes for a more immersive experience, but not required. 
+
+**This video is best watched on the YouTube website.** 
 ::pagebreak 
 
 ## {toc=false}
