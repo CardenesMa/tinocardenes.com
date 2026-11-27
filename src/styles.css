@@ -677,7 +677,8 @@
     text-wrap: pretty;
   }
 
-  .prose p:not([class])+p:not([class]) {
+  /* {indent} on a paragraph in book.md. */
+  .prose p[data-indent] {
     text-indent: 1.4em;
   }
 

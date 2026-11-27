@@ -113,7 +113,7 @@ function blocks(nodes: Block[], ctx: Context): Node[] {
       case 'heading':
         return element(`h${node.depth}`, { id: node.attrs.id ?? ctx.slug(plainText(node.children)) }, inlines(node.children, ctx));
       case 'paragraph':
-        return element('p', {}, inlines(node.children, ctx));
+        return element('p', isSet(node.attrs.indent) ? { 'data-indent': '' } : {}, inlines(node.children, ctx));
       case 'list':
         return element('ul', {}, node.items.map((item) => element('li', {}, inlines(item, ctx))));
       case 'rule':

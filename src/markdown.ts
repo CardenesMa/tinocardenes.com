@@ -1,6 +1,6 @@
 // A small Markdown parser covering what book.md uses:
 //
-//   # Headings {key="value"}        paragraphs, hard breaks (line ending in \)
+//   # Headings {key="value"}        paragraphs {key="value"}, hard breaks (line ending in \)
 //   - lists                         --- rules             <!-- comments -->
 //   *em* _em_ **strong** [links](url)  &entities;  "smart quotes" -- dashes
 //
@@ -24,7 +24,7 @@ export type Inline =
 
 export type Block =
   | { type: 'heading'; depth: number; children: Inline[]; attrs: Attrs; line: number }
-  | { type: 'paragraph'; children: Inline[]; line: number }
+  | { type: 'paragraph'; children: Inline[]; attrs: Attrs; line: number }
   | { type: 'list'; items: Inline[][]; line: number }
   | { type: 'rule'; line: number }
   | Directive;
@@ -106,7 +106,8 @@ export function parse(source: string): Block[] {
       } else {
         const text: string[] = [];
         while (i < lines.length && lines[i].trim() && (text.length === 0 || !startsBlock(lines[i]))) text.push(lines[i++]);
-        out.push({ type: 'paragraph', children: inline(text.join('\n'), number), line: number });
+        const [content, attrs] = trailingAttrs(text.join('\n'));
+        out.push({ type: 'paragraph', children: inline(content, number), attrs, line: number });
       }
     }
     if (container) throw new BookError(`:::${container.name} is never closed with :::`, container.line);

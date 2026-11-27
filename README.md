@@ -69,6 +69,14 @@ Page titles take attributes in braces:
 `subtitle` sits under the title. `id` sets the link (`/#id`; defaults to the title).
 `toc=false` leaves the page out of the contents.
 
+A paragraph takes attributes the same way, at the end of its last line:
+
+```md
+A paragraph that should indent, as the one before it did. {indent}
+```
+
+Paragraphs don't indent on their own; add `{indent}` to the ones that should.
+
 Supported Markdown: headings, paragraphs, `-` lists, `---` rules, `*em*`,
 `**strong**`, `[links](url)`, line breaks with a trailing `\`, entities like
 `&nbsp;`, and `<!-- comments -->`. Quotes and dashes are typeset automatically.
