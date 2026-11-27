@@ -67,7 +67,7 @@ At Carnegie Mellon University, Tino studies computer science and music technolog
 - :download[Press photo]{href="/headshot.jpg"}
 :::
 
-# Nikolai Kapustin – Concerto No. 2 {subtitle="Played with the CMU Philharmonic"}
+# Nikolai Kapustin: Concerto No. 2 {subtitle="Played with the CMU Philharmonic"}
 
 ::youtube{id=Ng0rr-zxKEU}
 
@@ -82,16 +82,6 @@ Oct 31, 2026, Heinz Hall, Pittsburgh, PA
 12:59 – III. Rondo Toccata. Vivace. 
 
 19:00 – Encore
-
-
-Tino Cardenes, Piano
-
-Jacob Joyce, Conductor
-
-Carnegie Mellon Philharmonic
-
-
-10/31/2026, Heinz Hall, Pittsburgh PA
 
 
 
