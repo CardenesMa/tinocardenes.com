@@ -76,15 +76,24 @@ Oct 31, 2026, Heinz Hall, Pittsburgh, PA
 ::pagebreak 
 
 00:32 – I. Allegro Molto
+
 06:51 – II. Andante
-12:59 – III. Rondo Toccata. Vivace.
+
+12:59 – III. Rondo Toccata. Vivace. 
+
 19:00 – Encore
 
+
 Tino Cardenes, Piano
+
 Jacob Joyce, Conductor
+
 Carnegie Mellon Philharmonic
 
+
 10/31/2026, Heinz Hall, Pittsburgh PA
+
+
 
 Encore: An improvised arrangement of "The Great Pumpkin Waltz" and "Dorothy", in honor of the date of recording (Halloween). "Dorothy" was written by Dr. John for his mother, and Tino wanted to send a thanks to his own through this choice. 
 
