@@ -67,6 +67,30 @@ At Carnegie Mellon University, Tino studies computer science and music technolog
 - :download[Press photo]{href="/headshot.jpg"}
 :::
 
+# Nikolai Kapustin – Concerto No. 2 {subtitle="Played with the CMU Philharmonic"}
+
+::youtube{id=Ng0rr-zxKEU}
+
+Oct 31, 2026, Heinz Hall, Pittsburgh, PA 
+
+::pagebreak 
+
+00:32 – I. Allegro Molto
+06:51 – II. Andante
+12:59 – III. Rondo Toccata. Vivace.
+19:00 – Encore
+
+Tino Cardenes, Piano
+Jacob Joyce, Conductor
+Carnegie Mellon Philharmonic
+
+10/31/2026, Heinz Hall, Pittsburgh PA
+
+Encore: An improvised arrangement of "The Great Pumpkin Waltz" and "Dorothy", in honor of the date of recording (Halloween). "Dorothy" was written by Dr. John for his mother, and Tino wanted to send a thanks to his own through this choice. 
+
+Why is everybody dressed like that? The concerto was programmed on a Halloween concert! The audience was encouraged to bring their halloween spirit through costume, and much of the orchestra joined in on the fun. A close look shows the Viola section as Waldo, Flutes are Minions (and one Gru), and the Horns were Guy Fieri.
+
+::pagebreak
 
 # Projects {subtitle="Music, ensembles, and software"}
 
